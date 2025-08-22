@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Website</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Font Awesome untuk icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      /* Smooth Scroll */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Layout Utama -->
+    <div class="container">
+      <!-- Navbar -->
+      <header class="navbar">
+        <div class="browser-bar">
+          <div class="browser-controls">
+            <div class="control yellow"></div>
+            <div class="control green"></div>
+            <div class="control red"></div>
+          </div>
+
+          <div class="address-bar">
+            <span>www.rayaportofolio.com</span>
+          </div>
+
+          <div class="window-controls">
+            <button class="window-btn">_</button>
+            <button class="window-btn">□</button>
+            <button class="window-btn">×</button>
+          </div>
+        </div>
+
+        <nav class="nav-menu">
+          <ul>
+            <li class="active">
+              <a href="#home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+              </a>
+            </li>
+            <li>
+              <a href="#about">
+                <i class="fas fa-user"></i>
+                <span>About</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects">
+                <i class="fas fa-folder"></i>
+                <span>Projects</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact">
+                <i class="fas fa-envelope"></i>
+                <span>Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Konten Utama -->
+      <main class="content">
+        <!-- Home -->
+        <div class="profile-card-container" id="home">
+          <!-- Profile Card Kiri -->
+          <div class="profile-card">
+            <div class="card-inner">
+              <!-- Bagian Depan Kartu -->
+              <div class="card-front teal">
+                <div class="card-header">
+                  <div class="browser-controls">
+                    <div class="control yellow"></div>
+                    <div class="control green"></div>
+                    <div class="control red"></div>
+                  </div>
+                  <div class="card-title">Profile</div>
+                  <div class="window-controls">
+                    <button class="window-btn">×</button>
+                  </div>
+                </div>
+                <div class="card-content">
+                  <img
+                    class="profile-image"
+                    src="src/profile-removebg-preview.png"
+                    alt=""
+                  />
+                  <h3>Raya Fathan Nurrachmat</h3>
+                  <p>Pemrograman Perangkat Lunak</p>
+                  <p>SMKN 1 GARUT</p>
+                  <div class="flip-hint">(Click to flip)</div>
+                </div>
+              </div>
+
+              <!-- Bagian Belakang Kartu -->
+              <div class="card-back teal">
+                <div class="card-header">
+                  <div class="browser-controls">
+                    <div class="control yellow"></div>
+                    <div class="control green"></div>
+                    <div class="control red"></div>
+                  </div>
+                  <div class="card-title">Skills</div>
+                  <div class="window-controls">
+                    <button class="window-btn">×</button>
+                  </div>
+                </div>
+                <div class="card-content">
+                  <h3>Tech Stacks</h3>
+                  <ul class="skill-list">
+                    <li><div class="bullet"></div>HTML</li>
+                    <li><div class="bullet"></div>CSS</li>
+                    <li><div class="bullet"></div>Laravel</li>
+                    <li><div class="bullet"></div>GitHub</li>
+                    <li><div class="bullet"></div>JavaScript</li>
+                  </ul>
+                  <div class="flip-hint">(Click to flip back)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Konten Tengah -->
+          <div class="main-content">
+            <div class="window">
+              <div class="card-header">
+                <div class="browser-controls">
+                  <div class="control yellow"></div>
+                  <div class="control green"></div>
+                  <div class="control red"></div>
+                </div>
+                <div class="card-title">Welcome</div>
+                <div class="window-controls">
+                  <button class="window-btn">×</button>
+                </div>
+              </div>
+
+              <div class="window-content">
+                <div class="text-center">
+                  <h1>Portofolio Raya</h1>
+                  <p>Haloo!</p>
+                </div>
+
+                <!-- About -->
+                <section class="content-section" id="about">
+                  <h2 class="section-title yellow-bg">Tentang Saya</h2>
+                  <p>
+                    Haloo! Saya Raya Fathan Nurrachmat umur 16 tahun, saya
+                    adalah siswa kelas 11 di SMKN 1 Garut, jurusan Pemrograman
+                    Perangkat Lunak. Hobi saya adalah bermain game, coding,
+                    dan menonton anime. Saya tinggal di Garut, Jawa Barat,
+                    tepatnya di Sanding Burung Bao.
+                  </p>
+                </section>
+                             
+                <!-- Projects -->
+                <section class="content-section" id="projects">
+                  <h2 class="section-title teal-bg">Projek-Projek</h2>
+                  <div class="projects-grid">
+                    <div class="project-card">
+                      <img
+                        src="src/Screenshot 2025-08-22 080714.png"
+                        alt="UI/UX"
+                        class="project-image"
+                      />
+                      <h3>UI/UX</h3>
+                      <p>UI/UX design dasar menggunakan apikasi Figma</p>
+                    </div>
+                    <div class="project-card">
+                      <img
+                        class="project-image"
+                        src="src/ss web.jpeg"
+                        alt="Web Umum"
+                      />
+                      <h3>Web Umum</h3>
+                      <p>
+                        Tampilan Web umum menggunakan bahasa pemrograman HTML&CSS
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Contact -->
+                <section class="content-section" id="contact">
+                  <h2 class="section-title pink-bg">Kontak</h2>
+                  <div class="contact-info">
+                    <div class="contact-item">
+                      <div class="contact-bullet teal-bg"></div>
+                      <span>r4yy73@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                      <div class="contact-bullet yellow-bg"></div>
+                      <span>0878-2539-0810</span>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profile Card Kanan -->
+          <div class="profile-card">
+            <div class="card-inner">
+              <!-- Bagian Depan Kartu -->
+              <div class="card-front yellow">
+                <div class="card-header">
+                  <div class="browser-controls">
+                    <div class="control yellow"></div>
+                    <div class="control green"></div>
+                    <div class="control red"></div>
+                  </div>
+                  <div class="card-title">Sosmed</div>
+                  <div class="window-controls">
+                    <button class="window-btn">×</button>
+                  </div>
+                </div>
+                <div class="card-content">
+                  <img
+                    class="profile-image"
+                    src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png"
+                    alt="Github Logo"
+                  />
+                  <h3>Social Media</h3>
+                  <p>Get in touch</p>
+                  <div class="flip-hint">(Click to flip)</div>
+                </div>
+              </div>
+
+              <!-- Bagian Belakang Kartu -->
+              <div class="card-back yellow">
+                <div class="card-header">
+                  <div class="browser-controls">
+                    <div class="control yellow"></div>
+                    <div class="control green"></div>
+                    <div class="control red"></div>
+                  </div>
+                  <div class="card-title">Links</div>
+                  <div class="window-controls">
+                    <button class="window-btn">×</button>
+                  </div>
+                </div>
+                <div class="card-content">
+                  <h3>Social Media</h3>
+                  <ul class="skill-list">
+                    <li><div class="bullet"></div>GitHub: r4yy73</li>
+                    <li><div class="bullet"></div>Instagram: r4yy_73</li>
+                    <li><div class="bullet"></div>WhatsApp: 0878-2539-0810</li>
+                    <li><div class="bullet"></div>Email: r4yy73@gmail.com</li>
+                  </ul>
+                  <div class="flip-hint">(Click to flip back)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      // Flip Card
+      document.querySelectorAll(".profile-card").forEach((card) => {
+        card.addEventListener("click", function () {
+          this.querySelector(".card-inner").classList.toggle("is-flipped");
+        });
+      });
+
+      // Navbar highlight sesuai scroll
+      const sections = document.querySelectorAll("section, .profile-card-container");
+      const navLinks = document.querySelectorAll(".nav-menu li a");
+
+      window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop - 80;
+          const sectionHeight = section.clientHeight;
+          if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+            current = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.parentElement.classList.remove("active");
+          if (link.getAttribute("href") === "#" + current) {
+            link.parentElement.classList.add("active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
